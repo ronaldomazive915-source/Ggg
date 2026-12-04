@@ -1,0 +1,8 @@
+{
+  "name": "Remix Vaga Play ",
+  "description": "Plataforma independente de player multimédia inteligente, catálogo de filmes, séries e animes, downloads controlados, anúncios, pedidos e API de embed.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
